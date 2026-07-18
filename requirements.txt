@@ -1,0 +1,2 @@
+# No third-party dependencies are required.
+# boto3 is included with the AWS Lambda Python runtime.
